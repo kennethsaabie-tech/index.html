@@ -1,0 +1,6 @@
+{
+  "name": "iClone",
+  "description": "An interactive mobile operating system simulator with live apps, Control Centre, and system settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
